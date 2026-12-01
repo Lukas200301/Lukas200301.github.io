@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T08:00:21.408427+00:00",
+  "updated_at": "2026-12-01T15:55:17.134710+00:00",
   "summary": {
     "total_repositories": 17,
     "public_repositories": 9,
@@ -7,11 +7,11 @@
     "total_stars": 4,
     "total_forks": 3,
     "open_issues": 2,
-    "followers": 8,
+    "followers": 7,
     "following": 0
   },
   "profile": {
-    "followers": 8,
+    "followers": 7,
     "following": 0,
     "public_repos": 9,
     "public_gists": 0,
@@ -49,7 +49,7 @@
   "languages": [
     {
       "name": "Dart",
-      "bytes": 6383134,
+      "bytes": 6390826,
       "percentage": 42.7
     },
     {
@@ -149,9 +149,9 @@
     }
   ],
   "contributions": {
-    "total_contributions": 861,
-    "active_days": 234,
-    "current_streak": 0,
+    "total_contributions": 862,
+    "active_days": 235,
+    "current_streak": 1,
     "yearly_totals": {
       "2020": 28,
       "2021": 31,
@@ -159,7 +159,7 @@
       "2023": 114,
       "2024": 26,
       "2025": 166,
-      "2026": 475
+      "2026": 476
     },
     "weekday_averages": {
       "0": 0.24,
@@ -10272,7 +10272,7 @@
         "weekday": 0
       },
       "2026-11-30": {
-        "count": 0,
+        "count": 1,
         "weekday": 1
       },
       "2026-12-01": {
@@ -10408,7 +10408,7 @@
       "html_url": "https://github.com/Lukas200301/github-stats",
       "is_private": false,
       "created_at": "2025-11-26T19:47:41Z",
-      "pushed_at": "2026-11-30T07:53:36Z",
+      "pushed_at": "2026-12-01T15:49:29Z",
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
@@ -10478,7 +10478,7 @@
       "html_url": "https://github.com/Lukas200301/Lukas200301.github.io",
       "is_private": false,
       "created_at": "2024-11-26T19:10:14Z",
-      "pushed_at": "2026-11-29T07:11:47Z",
+      "pushed_at": "2026-11-30T08:00:22Z",
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
@@ -10741,14 +10741,14 @@
       "html_url": null,
       "is_private": true,
       "created_at": "2026-11-17T18:55:23Z",
-      "pushed_at": "2026-11-26T15:34:04Z",
+      "pushed_at": "2026-11-30T18:19:01Z",
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
       "topics": [],
       "primary_language": "Dart",
       "languages": {
-        "Dart": 1726892,
+        "Dart": 1734584,
         "C++": 85146,
         "PowerShell": 20232,
         "CMake": 12394,
