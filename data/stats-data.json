@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-01T15:55:17.134710+00:00",
+  "updated_at": "2026-12-02T21:32:41.284291+00:00",
   "summary": {
-    "total_repositories": 17,
-    "public_repositories": 9,
+    "total_repositories": 18,
+    "public_repositories": 10,
     "private_repositories": 8,
     "total_stars": 4,
     "total_forks": 3,
-    "open_issues": 2,
+    "open_issues": 3,
     "followers": 7,
     "following": 0
   },
   "profile": {
     "followers": 7,
     "following": 0,
-    "public_repos": 9,
+    "public_repos": 10,
     "public_gists": 0,
     "created_at": "2020-08-11T10:39:45Z"
   },
@@ -49,18 +49,18 @@
   "languages": [
     {
       "name": "Dart",
-      "bytes": 6390826,
-      "percentage": 42.7
+      "bytes": 6396967,
+      "percentage": 42.5
     },
     {
       "name": "TypeScript",
       "bytes": 2824559,
-      "percentage": 18.9
+      "percentage": 18.8
     },
     {
       "name": "Vue",
       "bytes": 1817206,
-      "percentage": 12.2
+      "percentage": 12.1
     },
     {
       "name": "JavaScript",
@@ -93,6 +93,11 @@
       "percentage": 1.6
     },
     {
+      "name": "Shell",
+      "bytes": 182109,
+      "percentage": 1.2
+    },
+    {
       "name": "PowerShell",
       "bytes": 177725,
       "percentage": 1.2
@@ -101,11 +106,6 @@
       "name": "Go",
       "bytes": 177264,
       "percentage": 1.2
-    },
-    {
-      "name": "Shell",
-      "bytes": 93441,
-      "percentage": 0.6
     },
     {
       "name": "Python",
@@ -149,8 +149,8 @@
     }
   ],
   "contributions": {
-    "total_contributions": 862,
-    "active_days": 235,
+    "total_contributions": 871,
+    "active_days": 236,
     "current_streak": 1,
     "yearly_totals": {
       "2020": 28,
@@ -159,13 +159,13 @@
       "2023": 114,
       "2024": 26,
       "2025": 166,
-      "2026": 476
+      "2026": 485
     },
     "weekday_averages": {
       "0": 0.24,
       "1": 0.44,
       "2": 0.28,
-      "3": 0.48,
+      "3": 0.51,
       "4": 0.35,
       "5": 0.29,
       "6": 0.28
@@ -10280,7 +10280,7 @@
         "weekday": 2
       },
       "2026-12-02": {
-        "count": 0,
+        "count": 9,
         "weekday": 3
       },
       "2026-12-03": {
@@ -10403,6 +10403,34 @@
   },
   "repositories": [
     {
+      "name": "autograf",
+      "full_name": "Lukas200301/autograf",
+      "html_url": "https://github.com/Lukas200301/autograf",
+      "is_private": false,
+      "created_at": "2026-12-02T08:26:36Z",
+      "pushed_at": "2026-12-02T11:56:41Z",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "topics": [
+        "bash",
+        "dashboard",
+        "grafana",
+        "homelab",
+        "linux",
+        "monitoring",
+        "prometheus",
+        "raspberry-pi",
+        "self-hosted"
+      ],
+      "primary_language": "Shell",
+      "languages": {
+        "Shell": 88668
+      },
+      "archived": false,
+      "description": "One-command Grafana + Prometheus monitoring for any Linux box or Raspberry Pi. It auto-detects your databases and services and builds the dashboards for you."
+    },
+    {
       "name": "github-stats",
       "full_name": "Lukas200301/github-stats",
       "html_url": "https://github.com/Lukas200301/github-stats",
@@ -10478,7 +10506,7 @@
       "html_url": "https://github.com/Lukas200301/Lukas200301.github.io",
       "is_private": false,
       "created_at": "2024-11-26T19:10:14Z",
-      "pushed_at": "2026-11-30T08:00:22Z",
+      "pushed_at": "2026-12-01T15:55:18Z",
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
@@ -10672,10 +10700,10 @@
       "html_url": null,
       "is_private": true,
       "created_at": "2026-05-14T09:37:35Z",
-      "pushed_at": "2026-11-12T12:03:57Z",
+      "pushed_at": "2026-12-01T20:11:31Z",
       "stars": 0,
       "forks": 0,
-      "open_issues": 0,
+      "open_issues": 1,
       "topics": [],
       "primary_language": "TypeScript",
       "languages": {
@@ -10741,14 +10769,14 @@
       "html_url": null,
       "is_private": true,
       "created_at": "2026-11-17T18:55:23Z",
-      "pushed_at": "2026-11-30T18:19:01Z",
+      "pushed_at": "2026-12-02T19:01:37Z",
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
       "topics": [],
       "primary_language": "Dart",
       "languages": {
-        "Dart": 1734584,
+        "Dart": 1740725,
         "C++": 85146,
         "PowerShell": 20232,
         "CMake": 12394,
