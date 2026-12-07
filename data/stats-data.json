@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T07:19:58.271038+00:00",
+  "updated_at": "2026-12-07T07:54:23.935104+00:00",
   "summary": {
     "total_repositories": 18,
     "public_repositories": 10,
@@ -49,48 +49,48 @@
   "languages": [
     {
       "name": "Dart",
-      "bytes": 6418104,
-      "percentage": 42.6
+      "bytes": 6856335,
+      "percentage": 44.2
     },
     {
       "name": "TypeScript",
       "bytes": 2824559,
-      "percentage": 18.7
+      "percentage": 18.2
     },
     {
       "name": "Vue",
       "bytes": 1817206,
-      "percentage": 12.1
+      "percentage": 11.7
     },
     {
       "name": "JavaScript",
       "bytes": 1186679,
-      "percentage": 7.9
+      "percentage": 7.7
     },
     {
       "name": "HTML",
       "bytes": 844298,
-      "percentage": 5.6
+      "percentage": 5.4
     },
     {
       "name": "C++",
       "bytes": 462770,
-      "percentage": 3.1
+      "percentage": 3.0
     },
     {
       "name": "C#",
       "bytes": 283150,
-      "percentage": 1.9
+      "percentage": 1.8
     },
     {
       "name": "CSS",
       "bytes": 267944,
-      "percentage": 1.8
+      "percentage": 1.7
     },
     {
       "name": "Kotlin",
       "bytes": 238812,
-      "percentage": 1.6
+      "percentage": 1.5
     },
     {
       "name": "Shell",
@@ -100,12 +100,12 @@
     {
       "name": "PowerShell",
       "bytes": 177725,
-      "percentage": 1.2
+      "percentage": 1.1
     },
     {
       "name": "Go",
       "bytes": 177264,
-      "percentage": 1.2
+      "percentage": 1.1
     },
     {
       "name": "Python",
@@ -149,9 +149,9 @@
     }
   ],
   "contributions": {
-    "total_contributions": 873,
-    "active_days": 238,
-    "current_streak": 1,
+    "total_contributions": 881,
+    "active_days": 239,
+    "current_streak": 2,
     "yearly_totals": {
       "2020": 28,
       "2021": 31,
@@ -159,10 +159,10 @@
       "2023": 114,
       "2024": 26,
       "2025": 166,
-      "2026": 487
+      "2026": 495
     },
     "weekday_averages": {
-      "0": 0.24,
+      "0": 0.26,
       "1": 0.44,
       "2": 0.28,
       "3": 0.51,
@@ -10296,7 +10296,7 @@
         "weekday": 6
       },
       "2026-12-06": {
-        "count": 0,
+        "count": 8,
         "weekday": 0
       },
       "2026-12-07": {
@@ -10436,7 +10436,7 @@
       "html_url": "https://github.com/Lukas200301/github-stats",
       "is_private": false,
       "created_at": "2025-11-26T19:47:41Z",
-      "pushed_at": "2026-12-06T07:12:34Z",
+      "pushed_at": "2026-12-07T07:47:42Z",
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
@@ -10506,7 +10506,7 @@
       "html_url": "https://github.com/Lukas200301/Lukas200301.github.io",
       "is_private": false,
       "created_at": "2024-11-26T19:10:14Z",
-      "pushed_at": "2026-12-05T07:32:11Z",
+      "pushed_at": "2026-12-06T07:19:59Z",
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
@@ -10769,14 +10769,14 @@
       "html_url": null,
       "is_private": true,
       "created_at": "2026-11-17T18:55:23Z",
-      "pushed_at": "2026-12-05T22:37:54Z",
+      "pushed_at": "2026-12-06T21:15:54Z",
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
       "topics": [],
       "primary_language": "Dart",
       "languages": {
-        "Dart": 1761862,
+        "Dart": 2200093,
         "C++": 85146,
         "PowerShell": 20232,
         "CMake": 12394,
