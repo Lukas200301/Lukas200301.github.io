@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T07:54:23.935104+00:00",
+  "updated_at": "2026-12-08T10:50:33.256549+00:00",
   "summary": {
     "total_repositories": 18,
     "public_repositories": 10,
@@ -49,33 +49,33 @@
   "languages": [
     {
       "name": "Dart",
-      "bytes": 6856335,
-      "percentage": 44.2
+      "bytes": 7286807,
+      "percentage": 45.7
     },
     {
       "name": "TypeScript",
       "bytes": 2824559,
-      "percentage": 18.2
+      "percentage": 17.7
     },
     {
       "name": "Vue",
       "bytes": 1817206,
-      "percentage": 11.7
+      "percentage": 11.4
     },
     {
       "name": "JavaScript",
       "bytes": 1186679,
-      "percentage": 7.7
+      "percentage": 7.4
     },
     {
       "name": "HTML",
       "bytes": 844298,
-      "percentage": 5.4
+      "percentage": 5.3
     },
     {
       "name": "C++",
       "bytes": 462770,
-      "percentage": 3.0
+      "percentage": 2.9
     },
     {
       "name": "C#",
@@ -95,7 +95,7 @@
     {
       "name": "Shell",
       "bytes": 182109,
-      "percentage": 1.2
+      "percentage": 1.1
     },
     {
       "name": "PowerShell",
@@ -149,9 +149,9 @@
     }
   ],
   "contributions": {
-    "total_contributions": 881,
-    "active_days": 239,
-    "current_streak": 2,
+    "total_contributions": 884,
+    "active_days": 240,
+    "current_streak": 3,
     "yearly_totals": {
       "2020": 28,
       "2021": 31,
@@ -159,11 +159,11 @@
       "2023": 114,
       "2024": 26,
       "2025": 166,
-      "2026": 495
+      "2026": 498
     },
     "weekday_averages": {
       "0": 0.26,
-      "1": 0.44,
+      "1": 0.45,
       "2": 0.28,
       "3": 0.51,
       "4": 0.36,
@@ -10300,7 +10300,7 @@
         "weekday": 0
       },
       "2026-12-07": {
-        "count": 0,
+        "count": 3,
         "weekday": 1
       },
       "2026-12-08": {
@@ -10436,7 +10436,7 @@
       "html_url": "https://github.com/Lukas200301/github-stats",
       "is_private": false,
       "created_at": "2025-11-26T19:47:41Z",
-      "pushed_at": "2026-12-07T07:47:42Z",
+      "pushed_at": "2026-12-08T10:46:21Z",
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
@@ -10506,7 +10506,7 @@
       "html_url": "https://github.com/Lukas200301/Lukas200301.github.io",
       "is_private": false,
       "created_at": "2024-11-26T19:10:14Z",
-      "pushed_at": "2026-12-06T07:19:59Z",
+      "pushed_at": "2026-12-07T07:54:24Z",
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
@@ -10769,14 +10769,14 @@
       "html_url": null,
       "is_private": true,
       "created_at": "2026-11-17T18:55:23Z",
-      "pushed_at": "2026-12-06T21:15:54Z",
+      "pushed_at": "2026-12-07T20:31:37Z",
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
       "topics": [],
       "primary_language": "Dart",
       "languages": {
-        "Dart": 2200093,
+        "Dart": 2630565,
         "C++": 85146,
         "PowerShell": 20232,
         "CMake": 12394,
