@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-14T13:54:02.796887+00:00",
+  "updated_at": "2026-12-15T19:27:46.894712+00:00",
   "summary": {
     "total_repositories": 18,
     "public_repositories": 10,
     "private_repositories": 8,
     "total_stars": 4,
     "total_forks": 3,
-    "open_issues": 3,
+    "open_issues": 2,
     "followers": 7,
     "following": 0
   },
@@ -50,32 +50,32 @@
     {
       "name": "Dart",
       "bytes": 7576217,
-      "percentage": 45.9
+      "percentage": 45.0
     },
     {
       "name": "TypeScript",
-      "bytes": 2935423,
-      "percentage": 17.8
+      "bytes": 3173638,
+      "percentage": 18.9
     },
     {
       "name": "Vue",
-      "bytes": 1952811,
-      "percentage": 11.8
+      "bytes": 2031831,
+      "percentage": 12.1
     },
     {
       "name": "JavaScript",
       "bytes": 1186679,
-      "percentage": 7.2
+      "percentage": 7.1
     },
     {
       "name": "HTML",
       "bytes": 844298,
-      "percentage": 5.1
+      "percentage": 5.0
     },
     {
       "name": "C++",
       "bytes": 494128,
-      "percentage": 3.0
+      "percentage": 2.9
     },
     {
       "name": "C#",
@@ -149,9 +149,9 @@
     }
   ],
   "contributions": {
-    "total_contributions": 912,
-    "active_days": 245,
-    "current_streak": 2,
+    "total_contributions": 939,
+    "active_days": 246,
+    "current_streak": 3,
     "yearly_totals": {
       "2020": 28,
       "2021": 31,
@@ -159,12 +159,12 @@
       "2023": 114,
       "2024": 26,
       "2025": 166,
-      "2026": 526
+      "2026": 553
     },
     "weekday_averages": {
       "0": 0.27,
-      "1": 0.5,
-      "2": 0.3,
+      "1": 0.52,
+      "2": 0.34,
       "3": 0.51,
       "4": 0.36,
       "5": 0.29,
@@ -10244,7 +10244,7 @@
         "weekday": 0
       },
       "2026-11-23": {
-        "count": 6,
+        "count": 5,
         "weekday": 1
       },
       "2026-11-24": {
@@ -10328,11 +10328,11 @@
         "weekday": 0
       },
       "2026-12-14": {
-        "count": 17,
+        "count": 28,
         "weekday": 1
       },
       "2026-12-15": {
-        "count": 0,
+        "count": 17,
         "weekday": 2
       },
       "2026-12-16": {
@@ -10436,7 +10436,7 @@
       "html_url": "https://github.com/Lukas200301/github-stats",
       "is_private": false,
       "created_at": "2025-11-26T19:47:41Z",
-      "pushed_at": "2026-12-14T13:48:56Z",
+      "pushed_at": "2026-12-15T19:23:17Z",
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
@@ -10506,7 +10506,7 @@
       "html_url": "https://github.com/Lukas200301/Lukas200301.github.io",
       "is_private": false,
       "created_at": "2024-11-26T19:10:14Z",
-      "pushed_at": "2026-12-13T13:14:19Z",
+      "pushed_at": "2026-12-14T13:54:03Z",
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
@@ -10700,15 +10700,15 @@
       "html_url": null,
       "is_private": true,
       "created_at": "2026-05-14T09:37:35Z",
-      "pushed_at": "2026-12-14T13:13:13Z",
+      "pushed_at": "2026-12-15T17:56:36Z",
       "stars": 0,
       "forks": 0,
-      "open_issues": 1,
+      "open_issues": 0,
       "topics": [],
       "primary_language": "TypeScript",
       "languages": {
-        "TypeScript": 1320110,
-        "Vue": 1038907,
+        "TypeScript": 1558325,
+        "Vue": 1117927,
         "PowerShell": 30006,
         "JavaScript": 23074,
         "Shell": 21562,
